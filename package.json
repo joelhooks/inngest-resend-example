@@ -23,7 +23,7 @@
     "inngest": "^2.4.1",
     "lucide-react": "=0.263.1",
     "next": "^13.4.2",
-    "next-auth": "^4.22.4",
+    "next-auth": "^4.24.15",
     "react": "18.2.0",
     "react-dom": "18.2.0",
     "resend": "^0.17.2",
